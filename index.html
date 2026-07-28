@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moula Bakhsh | Creative Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Animated Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Glowing Background Orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <div class="container">
+        <!-- Navigation Header -->
+        <header>
+            <div class="brand">
+                <span class="dot"></span>
+                <span>MOULA BAKHSH</span>
+            </div>
+            <nav id="navbar">
+                <a href="#overview" class="nav-btn active" data-tab="overview">Overview</a>
+                <a href="#education" class="nav-btn" data-tab="education">Education</a>
+                <a href="#experience" class="nav-btn" data-tab="experience">Experience</a>
+                <a href="#projects" class="nav-btn" data-tab="projects">Projects</a>
+                <a href="#certificates" class="nav-btn" data-tab="certificates">Certificates</a>
+                <a href="#awards" class="nav-btn" data-tab="awards">Awards</a>
+                <a href="#skills" class="nav-btn" data-tab="skills">Skills</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- 1. OVERVIEW SECTION -->
+            <section id="overview" class="tab-pane active">
+                <div class="hero-wrapper">
+                    
+                    <!-- Left Hero Content -->
+                    <div class="hero-left">
+                        <span class="greeting">Hello, I'm</span>
+                        <h1 class="hero-title">Moula Bakhsh</h1>
+                        <p class="hero-subtitle">Creative Frontend Developer & Public Speaker</p>
+                        <p class="hero-bio">
+                            Pre-Engineering and Information Technology student with a strong background in web development, public speaking, and community leadership. Experienced in building front-end projects, managing online stores, and leading teams through Model UN conferences. Driven to pursue higher education to deepen my technical expertise and solve practical problems through software engineering.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#projects" class="btn btn-primary nav-btn" data-tab="projects">View My Projects</a>
+                            <a href="mailto:moulabakhsh004@gmail.com" class="btn btn-secondary">Contact Me</a>
+                        </div>
+                    </div>
+
+                    <!-- Center Hero Photo with 4 Floating Badges -->
+                    <div class="hero-center">
+                        <div class="photo-glow-container">
+                            <div class="ring-pulse"></div>
+                            <img src="PICTURE.jpeg" alt="Moula Bakhsh" class="hero-photo">
+                            
+                            <!-- Floating Badges Around Profile -->
+                            <div class="floating-badge badge-top-left">
+                                <i class="fa-solid fa-code"></i> Frontend Dev
+                            </div>
+                            <div class="floating-badge badge-top-right">
+                                <i class="fa-solid fa-cart-shopping"></i> E-Commerce
+                            </div>
+                            <div class="floating-badge badge-bottom-left">
+                                <i class="fa-solid fa-laptop-code"></i> IT Specialist
+                            </div>
+                            <div class="floating-badge badge-bottom-right">
+                                <i class="fa-solid fa-microphone"></i> Public Speaker
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Highlight Cards -->
+                    <div class="hero-right">
+                        <div class="side-cards-container">
+                            <div class="side-card">
+                                <span class="badge-tag tag-purple">Academics</span>
+                                <h4>IT & Pre-Engineering</h4>
+                            </div>
+                            <div class="side-card">
+                                <span class="badge-tag tag-pink">Coding & Web</span>
+                                <h4>Frontend Development</h4>
+                            </div>
+                            <div class="side-card">
+                                <span class="badge-tag tag-purple">Diplomacy</span>
+                                <h4>MUN & Public Speaking</h4>
+                            </div>
+                            <div class="side-card">
+                                <span class="badge-tag tag-pink">Business</span>
+                                <h4>E-Commerce Operations</h4>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="social-links-row">
+                            <a href="mailto:moulabakhsh004@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                            <a href="https://linkedin.com/in/moulabakhsh" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://github.com/moulabakhsh" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://instagram.com/mbdashti2_9" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://x.com/mbdashti2_9" target="_blank" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Stats Counter Section -->
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <span class="stat-number" data-target="10">0</span><span class="plus">+</span>
+                        <p>Verified Certificates</p>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" data-target="3">0</span><span class="plus">+</span>
+                        <p>Diplomatic & Merit Awards</p>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" data-target="4">0</span><span class="plus">+</span>
+                        <p>Academic Qualifications</p>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" data-target="2">0</span><span class="plus">+</span>
+                        <p>Key Projects & Stores</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. EDUCATION SECTION -->
+            <section id="education" class="tab-pane">
+                <div class="section-title">
+                    <h2>Academic History</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="card-grid">
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>Diploma in Information Technology (DIT)</h3>
+                            <span class="date-badge">04/2025 - 05/2026</span>
+                        </div>
+                        <p class="card-sub">FAITH College of Information Technology | Hyderabad, Pakistan</p>
+                        <p class="card-body">Specialized in web development, programming fundamentals, computer architecture, Oracle databases, and software logic.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>Higher Secondary Certificate (HSC)</h3>
+                            <span class="date-badge">08/2024 - 04/2026</span>
+                        </div>
+                        <p class="card-sub">Army Public School And College System | Hyderabad, Pakistan</p>
+                        <p class="card-body">Completed Pre-Engineering academic track under BISE Hyderabad with A Grade merit standard.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>Secondary School Certificate (SSC)</h3>
+                            <span class="date-badge">08/2022 - 05/2024</span>
+                        </div>
+                        <p class="card-sub">Government High School Kashmore Town | Kashmore, Pakistan</p>
+                        <p class="card-body">Completed secondary education in Computer Science track under BISE Larkana with A Grade merit standard.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>Diploma in English Language</h3>
+                            <span class="date-badge">10/2025 - 12/2025</span>
+                        </div>
+                        <p class="card-sub">Pakistan American Cultural Center (PACC) | Hyderabad, Pakistan</p>
+                        <p class="card-body">Focused on advanced professional communication, public speaking, speech structure, and formal presentations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. EXPERIENCE SECTION -->
+            <section id="experience" class="tab-pane">
+                <div class="section-title">
+                    <h2>Professional Experience</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="card-grid">
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>Freelance Frontend Developer</h3>
+                            <span class="date-badge">05/2025 - Present</span>
+                        </div>
+                        <p class="card-sub">Fiverr Platform</p>
+                        <p class="card-body">Designed and developed responsive front-end web layouts using HTML, CSS, and JavaScript for international clients.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>MUN Delegate & Co-Director</h3>
+                            <span class="date-badge">02/2024 - Present</span>
+                        </div>
+                        <p class="card-sub">APSMUN & APSISMUN</p>
+                        <p class="card-body">Co-directed event planning, delegate training assemblies, and public relations for high school Model UN conferences.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>IT Teacher</h3>
+                            <span class="date-badge">06/2025 - 08/2025</span>
+                        </div>
+                        <p class="card-sub">Technical Instruction</p>
+                        <p class="card-body">Taught foundational computer concepts, programming logic, and MS Office applications to junior students.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>E-Commerce Store Specialist</h3>
+                            <span class="date-badge">04/2025 - 12/2025</span>
+                        </div>
+                        <p class="card-sub">LYRO Store Operations</p>
+                        <p class="card-body">Managed online store operations, product listings, digital channels, customer relations, and business workflows.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. PROJECTS SECTION -->
+            <section id="projects" class="tab-pane">
+                <div class="section-title">
+                    <h2>Featured Projects & Platforms</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="card-grid">
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>LYRO E-Commerce Store</h3>
+                            <span class="date-badge">03/2025 - 12/2025</span>
+                        </div>
+                        <p class="card-sub">E-Commerce Management & Branding</p>
+                        <p class="card-body">Built and managed a specialized online store, setting up inventory, checkout structures, digital branding, and online marketing channels.</p>
+                    </div>
+
+                    <div class="dark-card">
+                        <div class="card-header">
+                            <h3>MUN Co-Director & PR Operations</h3>
+                            <span class="date-badge">02/2024 - Present</span>
+                        </div>
+                        <p class="card-sub">Model United Nations Leadership</p>
+                        <p class="card-body">Managed delegate communication, training modules, event scheduling, and media operations for high school MUN conferences.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. CERTIFICATES SECTION -->
+            <section id="certificates" class="tab-pane">
+                <div class="section-title">
+                    <h2>Verified Certificates & Courses</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-card"><i class="fa-solid fa-cart-shopping"></i><h4>Selling Online</h4><span>HP LIFE</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-store"></i><h4>E-Commerce Management</h4><span>DigiSkills / Virtual Univ.</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-laptop-code"></i><h4>Freelancing Program</h4><span>DigiSkills / Virtual Univ.</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-robot"></i><h4>AI for Beginners</h4><span>HP LIFE</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-chart-line"></i><h4>Data Science & Analytics</h4><span>HP LIFE</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-file-excel"></i><h4>Getting Started with MS Excel</h4><span>Coursera</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-palette"></i><h4>CANVA Graphic Design</h4><span>Coursera</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-code"></i><h4>Simple Coding</h4><span>Open Learn University</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-bullhorn"></i><h4>Marketing Trivia</h4><span>Workshop Series</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-language"></i><h4>English Language Course</h4><span>PACC</span></div>
+                </div>
+            </section>
+
+            <!-- 6. AWARDS SECTION -->
+            <section id="awards" class="tab-pane">
+                <div class="section-title">
+                    <h2>Awards & Diplomatic Honors</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="cert-grid">
+                    <div class="cert-card"><i class="fa-solid fa-trophy"></i><h4>Special Mention</h4><span>APSMUN (24/12/2025)</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-trophy"></i><h4>Special Mention</h4><span>APSISMUN (11/12/2025)</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-award"></i><h4>The Motivator Award</h4><span>APSACS (14/01/2025)</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-star"></i><h4>A Grade Merit (HSC)</h4><span>BISE Hyderabad (02/01/2026)</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-star"></i><h4>A Grade Merit (SSC)</h4><span>BISE Larkana (01/08/2024)</span></div>
+                    <div class="cert-card"><i class="fa-solid fa-certificate"></i><h4>HRCA English Contest</h4><span>National Contest Award</span></div>
+                </div>
+            </section>
+
+            <!-- 7. SKILLS SECTION -->
+            <section id="skills" class="tab-pane">
+                <div class="section-title">
+                    <h2>Skills & Technical Knowledge</h2>
+                    <div class="title-line"></div>
+                </div>
+                <div class="skills-wrapper">
+                    <div class="skill-category">
+                        <h3>Programming & Web Development</h3>
+                        <div class="skill-pills">
+                            <span>Web Development (HTML, CSS)</span>
+                            <span>C++</span>
+                            <span>Python</span>
+                            <span>PHP</span>
+                            <span>Oracle SQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>E-Commerce & Digital Tools</h3>
+                        <div class="skill-pills">
+                            <span>E-Commerce Management</span>
+                            <span>Amazon Virtual Assistant</span>
+                            <span>Freelancing</span>
+                            <span>MS Office</span>
+                            <span>Adobe Photoshop</span>
+                            <span>CANVA Design</span>
+                            <span>Video Editing</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
